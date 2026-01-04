@@ -185,6 +185,8 @@ def assign_cluster_names(rfm_df, cluster_labels):
     cluster_means['Monetary_Rank'] = cluster_means['Monetary'].rank(ascending=False)  # Higher is better
     
     # Assign names based on characteristics
+    # Note: This is a simplified naming logic designed for 3-5 clusters
+    # For production use, consider more sophisticated segmentation rules
     cluster_names = {}
     for cluster in cluster_means.index:
         r_rank = cluster_means.loc[cluster, 'Recency_Rank']

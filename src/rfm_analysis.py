@@ -102,6 +102,7 @@ def create_rfm_scores(rfm_df, r_bins=5, f_bins=5, m_bins=5):
     rfm_scored = rfm_df.copy()
     
     # Recency: Lower is better (1 = most recent, 5 = least recent)
+    # Note: duplicates='drop' handles cases where bin edges overlap due to duplicate values
     rfm_scored['R_Score'] = pd.qcut(rfm_scored['Recency'], q=r_bins, labels=[5, 4, 3, 2, 1], duplicates='drop')
     
     # Frequency: Higher is better (5 = most frequent, 1 = least frequent)
