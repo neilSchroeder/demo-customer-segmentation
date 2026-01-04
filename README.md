@@ -63,6 +63,13 @@ Open and run the Jupyter notebook:
 jupyter notebook notebooks/customer_segmentation.ipynb
 ```
 
+Or run the example script with sample data:
+```bash
+python example_usage.py
+```
+
+**Note**: The example script uses synthetic data for demonstration. For real insights, use the Jupyter notebook with the actual dataset.
+
 ## 📈 Analysis Workflow
 
 1. **Data Loading & Cleaning**
